@@ -1,0 +1,4 @@
+Strategy,Return %,Return with dividends %,Trades,Days held,Largest fall %
+Moving average rule,-1.8201793028585156,-1.8201793028585156,16,20,-4.688687226243637
+LSTM rule (main result),0.0,0.0,0,0,0.0
+Buy and hold,-3.8496162719525273,-0.39684856474723196,2,54,-6.70046630989265
