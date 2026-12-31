@@ -105,12 +105,10 @@ Both models were retrained on all data up to 30 November 2026 (last close: **PKR
 ```text
 .
 ├── OGDC_Stock_Prediction.ipynb                 # Complete reproducible notebook (end-to-end)
-├── OGDC_Report.pdf / OGDC_Report.docx          # Final project report
+├── OGDC_Report.docx                            # Final project report
 ├── OGDC_Presentation.pptx                      # Presentation slides
 ├── STRATEGY.md                                 # Project plan and fixed decisions
 ├── requirements.txt                            # Python dependencies
-├── OGDC_Data_and_Scripts.zip                   # Archive of data and scripts
-├── CEP-CEA-AIML-Batch2023-FINAL_v2_2026-12-06.pdf  # Course assignment brief
 ├── data/
 │   ├── OGDC_Nov2025_Nov2026.csv / .xlsx        # Main study dataset (268 trading days)
 │   ├── ogdc_clean.csv                          # Cleaned dataset used by notebook
@@ -125,9 +123,7 @@ Both models were retrained on all data up to 30 November 2026 (last close: **PKR
 │   ├── make_csv.py                             # Parses JSON to CSV & infers dividends
 │   └── validate_data.py                        # Internal consistency checks
 ├── results/                                    # CSV summaries & cleaning log
-├── figures/                                    # All generated plots (PNG)
-└── viva_prep/
-    └── Viva_Questions_and_Answers.docx         # Defense preparation notes
+└── figures/                                    # All generated plots (PNG)
 ```
 
 ---

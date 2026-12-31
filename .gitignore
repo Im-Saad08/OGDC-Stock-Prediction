@@ -16,3 +16,9 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Excluded project documents and archives
+CEP-CEA-AIML-Batch2023-FINAL_v2_2026-12-06.pdf
+OGDC_Report.pdf
+OGDC_Data_and_Scripts.zip
+viva_prep/
